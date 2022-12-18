@@ -20,4 +20,4 @@ Allows you to random tick a specific block every 2 seconds. This is not a regula
 Also known as soulbound, preserves your items on death! It costs echo shards and gets 3 charges per shard used, but can be charged as many times as you want.
 # ???
 ### Amogus Brick
-Amogus Brick. `/give @p brick{ItemUpgrade:"itemupgrader_core:brick"}`
+Amogus Brick. Mascot of the mod. Do `/give @p brick{ItemUpgrade:"itemupgrader_core:brick"}` to wield its power yourself.
