@@ -17,6 +17,7 @@ Catalyst: Dragon Breath
 A good defense against any damage marked as magic, reducing it by -50%
 ### Hearty
 Catalyst: Golden Apple  
+Grants +4 Max Health (+2 hearts)
 # Leggings
 ### Sturdy Legs
 Catalyst: Iron Block  
