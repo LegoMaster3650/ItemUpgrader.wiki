@@ -13,7 +13,7 @@ Defend your cranium against the various threats it faces! -80% damage against an
 Catalyst: Netherite Scrap  
 A simple boost of +2 Armor, +2 Toughness, and +2 Knockback Resistance
 ### Reality Anchor
-Catalyst: Dragon Breath  
+Catalyst: Dragon's Breath  
 A good defense against any damage marked as magic, reducing it by -50%
 ### Hearty
 Catalyst: Golden Apple  
