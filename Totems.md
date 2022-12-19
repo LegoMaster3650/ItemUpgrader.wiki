@@ -12,5 +12,5 @@ The position can also be cleared with a shift+left click
 Catalyst: TNT  
 Explodes with the same power as TNT when this totem triggers. Puts most totem upgrades on a 30 second cooldown.
 # Dragon Totem
-Catalyst: Dragon's Breath
+Catalyst: Dragon's Breath  
 Grants 30 seconds of various offensive buffs when triggered. Puts most totem upgrades on a 2 minute cooldown.
