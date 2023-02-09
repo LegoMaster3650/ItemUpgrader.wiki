@@ -26,16 +26,6 @@ Catalyst: Anvil (any stage)
 ### Echoing
 Catalyst: Echo Shard (can be applied multiple times to stack/replenish charges)  
 Also known as soulbound, preserves your items on death! It costs echo shards and gets 5 charges per shard used, but can be charged as many times as you want.
-# Elytra
-### Leather Binding
-Catalyst: Leather  
-+3 levels of unbreaking, super durable!
-### Vector
-Catalyst: Slimeball  
-Very slightly tweaks the air friction for the elytra, causing the maximum speed to be higher and speed loss to be lower
-### Wind Catcher
-Catalyst: Any Carpet  
-Grants a constant boost (slightly over half the power of a firework) when above y=1024.
 # ???
 ### Amogus Brick
 Catalyst: None, only accessed via commands.  
