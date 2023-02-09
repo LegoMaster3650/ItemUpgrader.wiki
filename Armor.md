@@ -8,6 +8,9 @@ Take the light with you, gaining night vision when in a light level of 10 or abo
 ### Head Shield
 Catalyst: Shulker Shell  
 Defend your cranium against the various threats it faces! -80% damage against any elytra impact or helmet damaging sources.
+### Pumpkin Head
+Catalyst: Carved Pumpkin  
+Prevents endermen from angering if looked at when worn similar to how a carved pumpkin works.
 # Chestplates
 ### Heavy Armor
 Catalyst: Netherite Scrap  
