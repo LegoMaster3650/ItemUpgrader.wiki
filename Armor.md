@@ -42,3 +42,13 @@ Doesn't work if too low on hunger.
 ### Speedster
 Catalyst: Cake  
 Just a simple +30% speed boost.
+# Elytra
+### Leather Binding
+Catalyst: Leather  
++3 levels of unbreaking, super durable!
+### Vector
+Catalyst: Slimeball  
+Very slightly tweaks the air friction for the elytra, causing the maximum speed to be higher and speed loss to be lower
+### Wind Catcher
+Catalyst: Any Carpet  
+Grants a constant boost (slightly over half the power of a firework) when above y=1024.
